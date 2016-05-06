@@ -8,3 +8,7 @@
 ### 更改内容
 
 - 添加微信支付功能
+
+#### 文件路径
+
+- https://github.com/haigame7/H7-CodeFile/tree/master/WeChatIOS
